@@ -1,0 +1,28 @@
+# --- Environments ---
+.venv/
+node_modules/
+env/
+venv/
+
+# --- Python Artifacts ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# --- OS specific ---
+.DS_Store
+Thumbs.db
+
+# --- Data & Large Files ---
+# Ignore large datasets that shouldn't be on GitHub
+data/*.csv
+data/*.json
+data/*.npy
+data/*.npz
+!data/.gitkeep  # Keep the folder structure but not the files
+
+# --- UV Specific ---
+# We keep uv.lock, but some prefer to ignore the tool's internal cache
+.uv/
